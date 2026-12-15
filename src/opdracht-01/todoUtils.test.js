@@ -14,8 +14,8 @@ describe('Todo Utils', () => {
   });
 
   test('getTodoPriority geeft high voor urgent', () => {
-    const urgent = getTodoPriority('high')
-    expect(urgent).toBe('low'); // Deze test faalt! Vervang deze regel met je eigen test
+    const urgent = getTodoPriority('urgent')
+    expect(urgent).toBe('high'); // Deze test faalt! Vervang deze regel met je eigen test
   });
 
   test('getTodoPriority geeft low voor normale todo', () => {
